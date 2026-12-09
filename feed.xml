@@ -8,13 +8,19 @@
     <link>https://johnsamilin.github.io</link>
     <description>Latest stuff from John Samilin</description>
     <language>ru</language>
-    <lastBuildDate>Wed, 09 Dec 2026 08:16:25 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 10:37:06 GMT</lastBuildDate>
     <atom:link href="https://johnsamilin.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://johnsamilin.github.io/icon.png</url>
       <title>Solo Notes</title>
       <link>https://johnsamilin.github.io</link>
     </image>
+    <item>
+      <title>digiKam vs 9x15 Feature Comparison</title>
+      <link>https://johnsamilin.github.io/?note=Digikam%20Companion%20aka%209x15%2FdigiKam%20vs%209x15%20Feature%20Comparison.html</link>
+      <guid isPermaLink="false">Digikam Companion aka 9x15/digiKam vs 9x15 Feature Comparison.html</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Testing</title>
       <link>https://johnsamilin.github.io/?note=Solo%2Fplans%2FTesting.html</link>
@@ -32,6 +38,16 @@
       <category>architecture</category>
       <category>feature</category>
       <category>implemented</category>
+    </item>
+    <item>
+      <title>Semantic Image Search — rclip research notes (Android - 9x15)</title>
+      <link>https://johnsamilin.github.io/?note=Digikam%20Companion%20aka%209x15%2FSemantic%20Image%20Search%20%E2%80%94%20rclip%20research%20notes%20(Android%20-%209x15).html</link>
+      <guid isPermaLink="false">Digikam Companion aka 9x15/Semantic Image Search — rclip research notes (Android - 9x15).html</guid>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+      <category>9x15</category>
+      <category>ai-generated</category>
+      <category>feature</category>
+      <category>plans/next up</category>
     </item>
     <item>
       <title>Read-it-later</title>
@@ -79,6 +95,17 @@
       <guid isPermaLink="false">Solo/plans/Publishing to app stores.html</guid>
       <pubDate>Thu, 17 Sep 2026 00:00:00 GMT</pubDate>
       <category>plans</category>
+    </item>
+    <item>
+      <title>9x15 Multiplatform Build Plan</title>
+      <link>https://johnsamilin.github.io/?note=Digikam%20Companion%20aka%209x15%2F9x15%20Multiplatform%20Build%20Plan.html</link>
+      <guid isPermaLink="false">Digikam Companion aka 9x15/9x15 Multiplatform Build Plan.html</guid>
+      <pubDate>Fri, 11 Sep 2026 00:00:00 GMT</pubDate>
+      <category>9x15</category>
+      <category>ai-generated</category>
+      <category>architecture</category>
+      <category>feature</category>
+      <category>plans/next up</category>
     </item>
     <item>
       <title>Changelog</title>
