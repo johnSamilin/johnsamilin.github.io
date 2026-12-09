@@ -8,7 +8,7 @@
     <link>https://johnsamilin.github.io</link>
     <description>Latest stuff from John Samilin</description>
     <language>ru</language>
-    <lastBuildDate>Fri, 24 Jul 2026 10:37:30 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 08:16:25 GMT</lastBuildDate>
     <atom:link href="https://johnsamilin.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://johnsamilin.github.io/icon.png</url>
@@ -16,10 +16,76 @@
       <link>https://johnsamilin.github.io</link>
     </image>
     <item>
+      <title>Testing</title>
+      <link>https://johnsamilin.github.io/?note=Solo%2Fplans%2FTesting.html</link>
+      <guid isPermaLink="false">Solo/plans/Testing.html</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+      <category>plans</category>
+      <category>plans/next up</category>
+    </item>
+    <item>
+      <title>Semantic search</title>
+      <link>https://johnsamilin.github.io/?note=Solo%2Fplans%2FSemantic%20search.html</link>
+      <guid isPermaLink="false">Solo/plans/Semantic search.html</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <category>ai-generated</category>
+      <category>architecture</category>
+      <category>feature</category>
+      <category>implemented</category>
+    </item>
+    <item>
+      <title>Read-it-later</title>
+      <link>https://johnsamilin.github.io/?note=Solo%2Fplans%2FRead-it-later.html</link>
+      <guid isPermaLink="false">Solo/plans/Read-it-later.html</guid>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+      <category>ai-generated</category>
+      <category>architecture</category>
+      <category>feature</category>
+      <category>implemented</category>
+    </item>
+    <item>
+      <title>Saved searches</title>
+      <link>https://johnsamilin.github.io/?note=Solo%2Fplans%2FSaved%20searches.html</link>
+      <guid isPermaLink="false">Solo/plans/Saved searches.html</guid>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+      <category>ai-generated</category>
+      <category>architecture</category>
+      <category>implemented</category>
+      <category>feature</category>
+    </item>
+    <item>
+      <title>Video memos</title>
+      <link>https://johnsamilin.github.io/?note=Solo%2Fplans%2FVideo%20memos.html</link>
+      <guid isPermaLink="false">Solo/plans/Video memos.html</guid>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+      <category>ai-generated</category>
+      <category>architecture</category>
+      <category>feature</category>
+      <category>implemented</category>
+    </item>
+    <item>
+      <title>Voice memos</title>
+      <link>https://johnsamilin.github.io/?note=Solo%2Fplans%2FVoice%20memos.html</link>
+      <guid isPermaLink="false">Solo/plans/Voice memos.html</guid>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+      <category>ai-generated</category>
+      <category>architecture</category>
+      <category>feature</category>
+      <category>implemented</category>
+    </item>
+    <item>
+      <title>Publishing to app stores</title>
+      <link>https://johnsamilin.github.io/?note=Solo%2Fplans%2FPublishing%20to%20app%20stores.html</link>
+      <guid isPermaLink="false">Solo/plans/Publishing to app stores.html</guid>
+      <pubDate>Thu, 17 Sep 2026 00:00:00 GMT</pubDate>
+      <category>plans</category>
+    </item>
+    <item>
       <title>Changelog</title>
       <link>https://johnsamilin.github.io/?note=Solo%2FChangelog.html</link>
       <guid isPermaLink="false">Solo/Changelog.html</guid>
       <pubDate>Wed, 22 Jul 2026 00:00:00 GMT</pubDate>
+      <category>solo</category>
     </item>
     <item>
       <title>Theme- Alighieri</title>
@@ -27,6 +93,7 @@
       <guid isPermaLink="false">Solo/Theme- Alighieri.html</guid>
       <pubDate>Fri, 17 Jul 2026 00:00:00 GMT</pubDate>
       <category>Showcase</category>
+      <category>solo</category>
     </item>
     <item>
       <title>Theme- FBI</title>
@@ -34,6 +101,7 @@
       <guid isPermaLink="false">Solo/Theme- FBI.html</guid>
       <pubDate>Fri, 17 Jul 2026 00:00:00 GMT</pubDate>
       <category>Showcase</category>
+      <category>solo</category>
     </item>
     <item>
       <title>Theme- air</title>
@@ -41,6 +109,7 @@
       <guid isPermaLink="false">Solo/Theme- air.html</guid>
       <pubDate>Fri, 17 Jul 2026 00:00:00 GMT</pubDate>
       <category>Showcase</category>
+      <category>solo</category>
     </item>
     <item>
       <title>Theme- narrow</title>
@@ -48,6 +117,7 @@
       <guid isPermaLink="false">Solo/Theme- narrow.html</guid>
       <pubDate>Fri, 17 Jul 2026 00:00:00 GMT</pubDate>
       <category>Showcase</category>
+      <category>solo</category>
     </item>
     <item>
       <title>Theme- terminal</title>
@@ -55,6 +125,7 @@
       <guid isPermaLink="false">Solo/Theme- terminal.html</guid>
       <pubDate>Fri, 17 Jul 2026 00:00:00 GMT</pubDate>
       <category>Showcase</category>
+      <category>solo</category>
     </item>
     <item>
       <title>Theme- typewriter</title>
@@ -62,12 +133,49 @@
       <guid isPermaLink="false">Solo/Theme- typewriter.html</guid>
       <pubDate>Fri, 17 Jul 2026 00:00:00 GMT</pubDate>
       <category>Showcase</category>
+      <category>solo</category>
     </item>
     <item>
       <title>Who dis</title>
       <link>https://johnsamilin.github.io/?note=Who%20dis.html</link>
       <guid isPermaLink="false">Who dis.html</guid>
       <pubDate>Fri, 17 Jul 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Implementation plan update</title>
+      <link>https://johnsamilin.github.io/?note=Solo%2Fplans%2FAndroid%20app%2FImplementation%20plan%20update.html</link>
+      <guid isPermaLink="false">Solo/plans/Android app/Implementation plan update.html</guid>
+      <pubDate>Thu, 16 Apr 2026 00:00:00 GMT</pubDate>
+      <category>ai-generated</category>
+      <category>architecture</category>
+      <category>implemented</category>
+    </item>
+    <item>
+      <title>Architecture update</title>
+      <link>https://johnsamilin.github.io/?note=Solo%2Fplans%2FAndroid%20app%2FArchitecture%20update.html</link>
+      <guid isPermaLink="false">Solo/plans/Android app/Architecture update.html</guid>
+      <pubDate>Mon, 13 Apr 2026 00:00:00 GMT</pubDate>
+      <category>ai-generated</category>
+      <category>architecture</category>
+      <category>implemented</category>
+    </item>
+    <item>
+      <title>Architecture</title>
+      <link>https://johnsamilin.github.io/?note=Solo%2Fplans%2FAndroid%20app%2FArchitecture.html</link>
+      <guid isPermaLink="false">Solo/plans/Android app/Architecture.html</guid>
+      <pubDate>Mon, 13 Apr 2026 00:00:00 GMT</pubDate>
+      <category>ai-generated</category>
+      <category>architecture</category>
+      <category>implemented</category>
+    </item>
+    <item>
+      <title>Implementation plan</title>
+      <link>https://johnsamilin.github.io/?note=Solo%2Fplans%2FAndroid%20app%2FImplementation%20plan.html</link>
+      <guid isPermaLink="false">Solo/plans/Android app/Implementation plan.html</guid>
+      <pubDate>Mon, 13 Apr 2026 00:00:00 GMT</pubDate>
+      <category>implemented</category>
+      <category>architecture</category>
+      <category>ai-generated</category>
     </item>
   </channel>
 </rss>
