@@ -8,13 +8,22 @@
     <link>https://johnsamilin.github.io</link>
     <description>Latest stuff from John Samilin</description>
     <language>ru</language>
-    <lastBuildDate>Wed, 09 Dec 2026 10:37:06 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:14:41 GMT</lastBuildDate>
     <atom:link href="https://johnsamilin.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://johnsamilin.github.io/icon.png</url>
       <title>Solo Notes</title>
       <link>https://johnsamilin.github.io</link>
     </image>
+    <item>
+      <title>Semantic search</title>
+      <link>https://johnsamilin.github.io/?note=Digikam%20Companion%20aka%209x15%2FSemantic%20search.html</link>
+      <guid isPermaLink="false">Digikam Companion aka 9x15/Semantic search.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <category>9x15</category>
+      <category>feature</category>
+      <category>human-written</category>
+    </item>
     <item>
       <title>digiKam vs 9x15 Feature Comparison</title>
       <link>https://johnsamilin.github.io/?note=Digikam%20Companion%20aka%209x15%2FdigiKam%20vs%209x15%20Feature%20Comparison.html</link>
@@ -47,7 +56,6 @@
       <category>9x15</category>
       <category>ai-generated</category>
       <category>feature</category>
-      <category>plans/next up</category>
     </item>
     <item>
       <title>Read-it-later</title>
